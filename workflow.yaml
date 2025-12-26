@@ -1,0 +1,10 @@
+steps:
+  - type: print
+    message: "Starting weather workflow"
+
+  - type: weather
+    latitude: 53.3498
+    longitude: -6.2603
+
+  - type: print
+    message: "Workflow finished"
